@@ -362,13 +362,7 @@ function avviaCitta(
       ctx.globalAlpha = Math.min(1, 0.55 + lume * 0.5);
       ctx.fillStyle = colore;
       ctx.beginPath();
-      ctx.roundRect(
-        s.vert ? -6 : -12,
-        s.vert ? -12 : -6,
-        s.vert ? 12 : 24,
-        s.vert ? 24 : 12,
-        3,
-      );
+      ctx.roundRect(s.vert ? -6 : -12, s.vert ? -12 : -6, s.vert ? 12 : 24, s.vert ? 24 : 12, 3);
       ctx.fill();
       ctx.restore();
     }
@@ -551,9 +545,7 @@ const FINALITA: readonly { testo: string; colore: string; icona: ReactNode }[] =
   {
     testo: "Stalli rosa per le future mamme",
     colore: "#f08cc4",
-    icona: (
-      <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z" />
-    ),
+    icona: <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z" />,
   },
   {
     testo: "Paghi la sosta dal telefono",
@@ -936,8 +928,7 @@ export default function PaginaBenvenuto() {
           >
             {registrazione ? (
               <p className="text-base text-slate-700">
-                Crea il tuo account da Automobilista con email, password e la targa del tuo
-                veicolo.
+                Crea il tuo account da Automobilista con email, password e la targa del tuo veicolo.
               </p>
             ) : null}
             <SchermataAccesso

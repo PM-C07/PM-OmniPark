@@ -833,7 +833,12 @@ main:focus {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.65) 50%, transparent 65%);
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 65%
+  );
   transform: translateX(-120%);
   animation: benvenuto-brilla 3.2s ease-in-out 2s infinite;
 }
